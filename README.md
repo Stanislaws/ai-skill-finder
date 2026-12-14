@@ -29,15 +29,21 @@ The catalog covers five fields: software developers and AI engineers; financial 
 
 ## Install
 
-**Claude app (claude.ai or desktop):** download `ai-skill-finder.zip` from the Releases page. In Claude, go to Customize → Skills, click "+", then "Upload a skill", and choose the ZIP. Code execution must be turned on.
+**Claude app (claude.ai or desktop):** download `ai-skill-finder.zip` from the [Releases page](https://github.com/Stanislaws/ai-skill-finder/releases/latest). In Claude, go to Customize → Skills, click "+", then "+ Create skill", choose "Upload a skill", and select the ZIP (don't unzip it). Code execution ("Create and edit files") must be turned on in Settings → Capabilities.
 
 **Claude Code, Codex, Gemini CLI and other agents** (needs Node.js):
 
 ```bash
-npx skills add Stanislaws/ai-skill-finder -a claude-code   # or -a codex, -a gemini-cli, -a cline, -a opencode
+npx skills add Stanislaws/ai-skill-finder -g -a claude-code
 ```
 
-Or copy the `skills/ai-skill-finder` folder into `~/.claude/skills/`.
+`-g` installs it for all your projects; without it, the skill only works in the folder you ran the command in. Swap `claude-code` for `codex`, `gemini-cli`, `antigravity-cli`, `cline` or `opencode` to install it in those agents. (Since June 18, 2026, Google has moved unpaid and Google One users from Gemini CLI to Antigravity CLI.)
+
+Or copy the `skills/ai-skill-finder` folder into `~/.claude/skills/` yourself.
+
+The skill runs a small Python 3 script (standard library only, no packages to install). On Windows the command may be `python` or `py` instead of `python3`; the skill tells Claude to try those.
+
+To check it works, ask: "I'm a content creator and editing takes forever. Is there a Claude skill that learns my style?"
 
 ## How it ranks tools
 
@@ -54,7 +60,7 @@ This updates every GitHub tool's last-commit date. To add a tool, copy an entry 
 
 ## Limits
 
-The catalog is a snapshot (last refreshed December 13, 2026). New tools appear every week, so the skill also tells Claude where to search live and how to vet what it finds. Recommendations in finance and law need human review and are not professional advice.
+The catalog is a snapshot (last refreshed December 14, 2026). New tools appear every week, so the skill also tells Claude where to search live and how to vet what it finds. Recommendations in finance and law need human review and are not professional advice.
 
 ## Example
 

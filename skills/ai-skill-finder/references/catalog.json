@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "platforms": {
   "claude": "Claude",
   "chatgpt": "ChatGPT / Codex",
@@ -109,7 +109,7 @@
    "origin": "official",
    "kind": "Agent",
    "url": "https://github.com/anthropics/claude-code",
-   "last_commit": "2026-12-12",
+   "last_commit": "2026-12-13",
    "fields": [
     "dev",
     "data"
@@ -141,7 +141,7 @@
    "origin": "official",
    "kind": "Agent",
    "url": "https://github.com/openai/codex",
-   "last_commit": "2026-12-13",
+   "last_commit": "2026-12-14",
    "fields": [
     "dev",
     "data"
@@ -183,8 +183,8 @@
     "method"
    ],
    "setup_level": 2,
-   "cost": 0,
-   "requires": null,
+   "cost": 1,
+   "requires": "A paid Gemini plan or API key. Since June 18, 2026, unpaid and Google One users have been moved to Antigravity CLI (see geminicli.com).",
    "summary": "Google's open-source agent for the terminal. Adds extensions from GitHub and MCP servers.",
    "install": {
     "gemini": [
@@ -200,7 +200,7 @@
    "origin": "company",
    "kind": "Agent",
    "url": "https://github.com/cline/cline",
-   "last_commit": "2026-12-11",
+   "last_commit": "2026-12-13",
    "fields": [
     "dev"
    ],
@@ -252,7 +252,7 @@
    "origin": "company",
    "kind": "Agent",
    "url": "https://github.com/sst/opencode",
-   "last_commit": "2026-12-13",
+   "last_commit": "2026-12-14",
    "fields": [
     "dev"
    ],
@@ -352,7 +352,7 @@
    "origin": "company",
    "kind": "Agent",
    "url": "https://github.com/All-Hands-AI/OpenHands",
-   "last_commit": "2026-12-12",
+   "last_commit": "2026-12-13",
    "fields": [
     "dev"
    ],
@@ -481,7 +481,7 @@
    "origin": "company",
    "kind": "MCP server",
    "url": "https://github.com/github/github-mcp-server",
-   "last_commit": "2026-12-10",
+   "last_commit": "2026-12-13",
    "fields": [
     "dev"
    ],
@@ -703,7 +703,7 @@
    "origin": "company",
    "kind": "Directory",
    "url": "https://github.com/vercel-labs/skills",
-   "last_commit": "2026-12-11",
+   "last_commit": "2026-12-14",
    "fields": [
     "all"
    ],
@@ -1292,7 +1292,7 @@
    "origin": "community",
    "kind": "Framework",
    "url": "https://github.com/TauricResearch/TradingAgents",
-   "last_commit": "2026-12-12",
+   "last_commit": "2026-12-13",
    "fields": [
     "fin"
    ],
@@ -1547,7 +1547,7 @@
    "origin": "company",
    "kind": "Plugin",
    "url": "https://github.com/adobe/skills",
-   "last_commit": "2026-12-13",
+   "last_commit": "2026-12-14",
    "fields": [
     "biz"
    ],
@@ -1600,7 +1600,7 @@
    "origin": "company",
    "kind": "Plugin",
    "url": "https://github.com/gitroomhq/postiz-agent",
-   "last_commit": "2026-12-11",
+   "last_commit": "2026-12-14",
    "fields": [
     "biz"
    ],
@@ -1759,7 +1759,7 @@
    "origin": "company",
    "kind": "Platform",
    "url": "https://github.com/n8n-io/n8n",
-   "last_commit": "2026-12-13",
+   "last_commit": "2026-12-14",
    "fields": [
     "biz",
     "data",
@@ -1811,7 +1811,7 @@
    "origin": "company",
    "kind": "Platform",
    "url": "https://github.com/langgenius/dify",
-   "last_commit": "2026-12-13",
+   "last_commit": "2026-12-14",
    "fields": [
     "biz",
     "data",

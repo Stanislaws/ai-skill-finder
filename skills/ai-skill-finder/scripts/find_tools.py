@@ -152,6 +152,12 @@ def as_markdown(rows, a, cat, top):
 
 
 def main():
+    # Windows consoles default to a legacy code page that cannot print arrows (→).
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--list", action="store_true", help="print the fields, goals and platforms, then exit")
     ap.add_argument("--field", help="dev, fin, biz, data, law, or other")

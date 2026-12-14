@@ -29,6 +29,8 @@ python3 scripts/find_tools.py --field biz --goal voice --platforms claude,gemini
 
 The script scores each tool on field and goal fit, keyword matches, who made it, how recently its code changed, and whether it fits the setup and budget limits. Tools that miss a limit stay in the list with a warning, so the person can see what they would get by stretching. Use `--json` if you want to process the results further.
 
+On Windows, use `python` (or `py`) if `python3` is not found.
+
 If you can't run code, read `references/catalog.json` directly and apply the same idea: field and goal first, then official before company-built before community, then recent before stale.
 
 ## Step 3: Check the top picks
@@ -59,6 +61,7 @@ If nothing fits, or the person's field or goal is outside the catalog, search li
 - Never ask the person to paste an API key, password or token into the chat. Tell them to set it as an environment variable or in the tool's settings.
 - Don't install or run anything on the person's computer unless they ask you to, and show them the command first.
 - For finance, legal and health tools, add one line that the output needs human review and is not professional advice.
+- Gemini: since June 18, 2026, Google has moved unpaid and Google One users from Gemini CLI to Antigravity CLI. If the person uses Gemini without a paid plan, say so, and for skills use `npx skills add <owner/repo> -a antigravity-cli` instead of `-a gemini-cli`.
 
 ## Keeping the catalog current
 

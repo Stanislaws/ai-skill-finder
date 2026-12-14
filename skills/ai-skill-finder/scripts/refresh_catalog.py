@@ -15,6 +15,7 @@ import datetime as dt
 import json
 import re
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -39,6 +40,12 @@ def last_commit(repo):
 
 
 def main():
+    # Windows consoles default to a legacy code page that cannot print arrows (→).
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()

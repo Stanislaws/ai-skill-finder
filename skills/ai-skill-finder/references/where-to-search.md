@@ -12,7 +12,7 @@ Add a suffix for each AI the person uses, and sort by last update:
 |---|---|
 | Claude | `claude skill` (also try `claude plugin`, `claude code`) |
 | ChatGPT / Codex | `codex skill` |
-| Gemini | `gemini-cli extension` |
+| Gemini | `gemini-cli extension` (also `antigravity` for unpaid users, who were moved to Antigravity CLI in June 2026) |
 | DeepSeek | `deepseek agent` |
 | Open-source agent | `mcp server` |
 
@@ -27,7 +27,7 @@ Works for Claude, Codex, Gemini CLI, Cline, OpenCode and others, because they sh
 
 - Browse: https://skills.sh
 - From a terminal: `npx skills find "<terms>"`
-- Install: `npx skills add <owner/repo> -a <agent>` where agent is `claude-code`, `codex`, `gemini-cli`, `cline`, `opencode` and others.
+- Install: `npx skills add <owner/repo> -a <agent>` where agent is `claude-code`, `codex`, `gemini-cli`, `antigravity-cli`, `cline`, `opencode` and others. Add `-g` to install for every project instead of only the current folder.
 
 ## Official MCP Registry
 
@@ -39,7 +39,7 @@ Every published MCP server. MCP servers work with Claude, Codex, Gemini CLI, Cli
 
 - **Claude:** in the Claude app, Customize → Connectors → Browse connectors; plugins at https://claude.com/plugins. Uploaded skills go in Customize → Skills.
 - **ChatGPT and Codex:** in ChatGPT, open Plugins and search. In Codex CLI, type `/plugins`. Source list: https://github.com/openai/plugins
-- **Gemini:** Gemini CLI extensions install straight from a GitHub URL. Gallery: https://geminicli.com/extensions
+- **Gemini:** Gemini CLI extensions install straight from a GitHub URL. Gallery: https://geminicli.com/extensions. Since June 18, 2026, unpaid and Google One users use Antigravity CLI instead of Gemini CLI.
 - **DeepSeek:** DeepSeek has no plugin store. Run any skill or MCP server through Cline or OpenCode with DeepSeek as the model provider. Community list: https://github.com/deepseek-ai/awesome-deepseek-agent
 
 ## Telling the person what you found

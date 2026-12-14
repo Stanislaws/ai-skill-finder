@@ -8,6 +8,8 @@ The skill mapped this to field `biz`, goal `voice`, platform `claude`, setup `1`
 python3 scripts/find_tools.py --field biz --goal voice --platforms claude --setup 1 --budget 0 --top 4
 ```
 
+![Example run](example-run.png)
+
 Output (December 13, 2026):
 
 ### Matches for Entrepreneur / marketer / sales: "Content in my own or my brand's style"

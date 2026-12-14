@@ -1,0 +1,2434 @@
+{
+ "generated": "2026-12-13",
+ "platforms": {
+  "claude": "Claude",
+  "chatgpt": "ChatGPT / Codex",
+  "gemini": "Gemini",
+  "deepseek": "DeepSeek",
+  "open": "Open-source agent"
+ },
+ "providers": {
+  "claude": "Anthropic (API key, not your Claude.ai plan)",
+  "chatgpt": "OpenAI (API key)",
+  "gemini": "Google Gemini (API key)",
+  "deepseek": "DeepSeek (API key from platform.deepseek.com)",
+  "open": "whichever model provider you use"
+ },
+ "fields": {
+  "dev": "Software developer / AI engineer",
+  "fin": "Financial analyst / investor / researcher",
+  "biz": "Entrepreneur / marketer / sales",
+  "data": "Data scientist / BI analyst",
+  "law": "Lawyer / legal consultant"
+ },
+ "goals": {
+  "dev": {
+   "code": "Write and refactor code",
+   "review": "Review code and catch bugs",
+   "docs": "Get current library docs",
+   "github": "Work with GitHub issues and PRs",
+   "web": "Automate a browser or test a site",
+   "method": "Plan work and keep the agent disciplined"
+  },
+  "fin": {
+   "model": "Models and valuation (DCF, comps, LBO)",
+   "research": "Earnings and equity research",
+   "market": "Pull market and macro data",
+   "trade": "Research trading strategies",
+   "close": "Accounting, close and reconciliation",
+   "kyc": "KYC and compliance checks",
+   "files": "Make Excel, Word, slides or PDF"
+  },
+  "biz": {
+   "copy": "Marketing copy and campaigns",
+   "voice": "Content in my own or my brand's style",
+   "seo": "SEO and site content",
+   "social": "Schedule social posts",
+   "visual": "Edit images, designs and video",
+   "sales": "Prospecting and CRM",
+   "auto": "Automate repetitive work",
+   "files": "Make Excel, Word, slides or PDF"
+  },
+  "data": {
+   "sql": "Write SQL and explore data",
+   "nb": "Notebooks and Python analysis",
+   "pipe": "dbt models and pipelines",
+   "wh": "Connect to a warehouse or database",
+   "viz": "Dashboards and data stories",
+   "sci": "Scientific or research analysis",
+   "files": "Make Excel, Word, slides or PDF"
+  },
+  "law": {
+   "contract": "Review contracts and NDAs",
+   "case": "Research case law",
+   "corpus": "Search our own documents",
+   "privacy": "Privacy and AI governance",
+   "lit": "Manage litigation work",
+   "study": "Law school and bar prep",
+   "files": "Make Excel, Word, slides or PDF"
+  }
+ },
+ "search_keywords": {
+  "code": "coding agent",
+  "review": "code review",
+  "docs": "documentation",
+  "github": "github",
+  "web": "browser automation",
+  "method": "workflow",
+  "model": "financial model valuation",
+  "research": "equity research",
+  "market": "market data",
+  "trade": "trading agents",
+  "close": "accounting reconciliation",
+  "kyc": "kyc compliance",
+  "files": "excel docx pptx",
+  "copy": "marketing copywriting",
+  "voice": "brand voice writing style",
+  "seo": "seo",
+  "social": "social media",
+  "visual": "video editing",
+  "sales": "sales crm",
+  "auto": "workflow automation",
+  "sql": "sql",
+  "nb": "jupyter",
+  "pipe": "dbt",
+  "wh": "database",
+  "viz": "dashboard",
+  "sci": "scientific",
+  "contract": "contract review",
+  "case": "case law",
+  "corpus": "legal documents",
+  "privacy": "privacy compliance",
+  "lit": "litigation",
+  "study": "law student"
+ },
+ "tools": [
+  {
+   "name": "Claude Code",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Agent",
+   "url": "https://github.com/anthropics/claude-code",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "dev",
+    "data"
+   ],
+   "goals": [
+    "code",
+    "review",
+    "github",
+    "method",
+    "nb"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": "a paid Claude plan or an Anthropic API key",
+   "summary": "Anthropic's coding agent for the terminal, IDE and desktop. Reads your repo, edits files, runs tests and installs plugins and skills.",
+   "install": {
+    "claude": [
+     "macOS / Linux:",
+     "$ curl -fsSL https://claude.ai/install.sh | bash",
+     "Windows (PowerShell):",
+     "$ irm https://claude.ai/install.ps1 | iex",
+     "Needs a paid Claude plan or an API key."
+    ]
+   }
+  },
+  {
+   "name": "Codex CLI",
+   "by": "OpenAI",
+   "origin": "official",
+   "kind": "Agent",
+   "url": "https://github.com/openai/codex",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "dev",
+    "data"
+   ],
+   "goals": [
+    "code",
+    "review",
+    "github",
+    "method"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": "a ChatGPT account or an OpenAI API key",
+   "summary": "OpenAI's coding agent that runs on your computer. Supports skills, plugins and MCP servers.",
+   "install": {
+    "chatgpt": [
+     "$ npm install -g @openai/codex",
+     "Or with Homebrew:",
+     "$ brew install --cask codex",
+     "Sign in with your ChatGPT account or an API key."
+    ]
+   }
+  },
+  {
+   "name": "Gemini CLI",
+   "by": "Google",
+   "origin": "official",
+   "kind": "Agent",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "dev",
+    "data"
+   ],
+   "goals": [
+    "code",
+    "review",
+    "github",
+    "method"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Google's open-source agent for the terminal. Adds extensions from GitHub and MCP servers.",
+   "install": {
+    "gemini": [
+     "$ npm install -g @google/gemini-cli",
+     "Or try it without installing:",
+     "$ npx @google/gemini-cli"
+    ]
+   }
+  },
+  {
+   "name": "Cline",
+   "by": "Cline",
+   "origin": "company",
+   "kind": "Agent",
+   "url": "https://github.com/cline/cline",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "code",
+    "review",
+    "method"
+   ],
+   "setup_level": 1,
+   "cost": 1,
+   "requires": null,
+   "summary": "Open-source coding agent for VS Code, JetBrains and the terminal. Works with almost any model, including DeepSeek, and has an MCP server marketplace.",
+   "install": {
+    "claude": [
+     "VS Code: install \"Cline\" from the Visual Studio Marketplace.",
+     "Terminal version:",
+     "$ npm i -g cline",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "VS Code: install \"Cline\" from the Visual Studio Marketplace.",
+     "Terminal version:",
+     "$ npm i -g cline",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "VS Code: install \"Cline\" from the Visual Studio Marketplace.",
+     "Terminal version:",
+     "$ npm i -g cline",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "VS Code: install \"Cline\" from the Visual Studio Marketplace.",
+     "Terminal version:",
+     "$ npm i -g cline",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "VS Code: install \"Cline\" from the Visual Studio Marketplace.",
+     "Terminal version:",
+     "$ npm i -g cline",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "OpenCode",
+   "by": "SST",
+   "origin": "company",
+   "kind": "Agent",
+   "url": "https://github.com/sst/opencode",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "code",
+    "review",
+    "method"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Open-source terminal coding agent that works with many model providers. Supports skills and MCP.",
+   "install": {
+    "claude": [
+     "$ curl -fsSL https://opencode.ai/v2/install | bash",
+     "Or with Homebrew:",
+     "$ brew install opencode",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ curl -fsSL https://opencode.ai/v2/install | bash",
+     "Or with Homebrew:",
+     "$ brew install opencode",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ curl -fsSL https://opencode.ai/v2/install | bash",
+     "Or with Homebrew:",
+     "$ brew install opencode",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ curl -fsSL https://opencode.ai/v2/install | bash",
+     "Or with Homebrew:",
+     "$ brew install opencode",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ curl -fsSL https://opencode.ai/v2/install | bash",
+     "Or with Homebrew:",
+     "$ brew install opencode",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Aider",
+   "by": "Aider-AI",
+   "origin": "community",
+   "kind": "Agent",
+   "url": "https://github.com/Aider-AI/aider",
+   "last_commit": "2026-05-22",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "code",
+    "review"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Pair programming in your terminal that edits files in a git repo and commits as it goes. Its README lists DeepSeek and Claude among the models it works best with.",
+   "install": {
+    "claude": [
+     "$ python -m pip install aider-install",
+     "$ aider-install",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ python -m pip install aider-install",
+     "$ aider-install",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ python -m pip install aider-install",
+     "$ aider-install",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ python -m pip install aider-install",
+     "$ aider-install",
+     "Then start it with DeepSeek:",
+     "$ aider --model deepseek",
+     "Add your DeepSeek key as the README shows."
+    ],
+    "open": [
+     "$ python -m pip install aider-install",
+     "$ aider-install",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "OpenHands",
+   "by": "All Hands AI",
+   "origin": "company",
+   "kind": "Agent",
+   "url": "https://github.com/All-Hands-AI/OpenHands",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "code",
+    "github",
+    "web"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Open-source platform for software agents that write code, run commands and browse the web inside a sandbox.",
+   "install": {
+    "claude": [
+     "Follow the quick start in the README. It runs locally with Docker.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Follow the quick start in the README. It runs locally with Docker.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Follow the quick start in the README. It runs locally with Docker.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Follow the quick start in the README. It runs locally with Docker.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Follow the quick start in the README. It runs locally with Docker.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "DeepSeek Harness (dsh)",
+   "by": "DeepSeek",
+   "origin": "official",
+   "kind": "Agent",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "code",
+    "method"
+   ],
+   "setup_level": 1,
+   "cost": 1,
+   "requires": null,
+   "summary": "DeepSeek's own agent harness, with a web interface. The closest thing to an official DeepSeek agent.",
+   "install": {
+    "deepseek": [
+     "$ npx @deepseek-ai/dsh web",
+     "Needs a DeepSeek API key."
+    ]
+   }
+  },
+  {
+   "name": "Awesome DeepSeek Agent",
+   "by": "DeepSeek",
+   "origin": "official",
+   "kind": "List",
+   "url": "https://github.com/deepseek-ai/awesome-deepseek-agent",
+   "last_commit": "2026-09-17",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "DeepSeek's curated list of agents and frameworks that work with its models. DeepSeek has no skill store, so this is where to start.",
+   "install": {
+    "deepseek": [
+     "Open the list and pick a project for your task. Most connect through an OpenAI-compatible API with base URL https://api.deepseek.com."
+    ]
+   }
+  },
+  {
+   "name": "Superpowers",
+   "by": "Jesse Vincent (obra)",
+   "origin": "community",
+   "kind": "Skills",
+   "url": "https://github.com/obra/superpowers",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "method",
+    "code",
+    "review"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "A popular skill library that makes coding agents plan, write tests first and review their own work before saying they're done.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin install superpowers@claude-plugins-official"
+    ],
+    "chatgpt": [
+     "Codex CLI: run /plugins, search \"superpowers\" and choose Install Plugin.",
+     "Codex app: Plugins in the sidebar, Coding section."
+    ],
+    "gemini": [
+     "$ gemini extensions install https://github.com/obra/superpowers"
+    ],
+    "open": [
+     "The README has steps for OpenCode, Cursor and other agents."
+    ],
+    "deepseek": [
+     "Use it through OpenCode with DeepSeek as the provider. See the README's OpenCode section."
+    ]
+   }
+  },
+  {
+   "name": "GitHub MCP Server",
+   "by": "GitHub",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/github/github-mcp-server",
+   "last_commit": "2026-12-10",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "github",
+    "review"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "GitHub's official server. Lets an agent read and manage issues, pull requests, code and Actions in your repositories.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ claude mcp add --transport http github https://api.githubcopilot.com/mcp/"
+    ],
+    "chatgpt": [
+     "Codex CLI:",
+     "$ codex mcp add github --url https://api.githubcopilot.com/mcp/"
+    ],
+    "gemini": [
+     "Gemini CLI:",
+     "$ gemini mcp add --transport http github https://api.githubcopilot.com/mcp/"
+    ],
+    "deepseek": [
+     "In Cline: MCP Servers → Configure, add \"github\" with URL https://api.githubcopilot.com/mcp/.",
+     "Set Cline's API provider to DeepSeek."
+    ],
+    "open": [
+     "Add it as an MCP server in your agent's settings (Cline, OpenCode and others) with URL https://api.githubcopilot.com/mcp/."
+    ]
+   }
+  },
+  {
+   "name": "Context7",
+   "by": "Upstash",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/upstash/context7",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev",
+    "data"
+   ],
+   "goals": [
+    "docs",
+    "code"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "Feeds the agent current, version-specific documentation for libraries, so it stops writing code against old APIs.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ claude mcp add --transport http context7 https://mcp.context7.com/mcp"
+    ],
+    "chatgpt": [
+     "Codex CLI:",
+     "$ codex mcp add context7 --url https://mcp.context7.com/mcp"
+    ],
+    "gemini": [
+     "Gemini CLI:",
+     "$ gemini mcp add --transport http context7 https://mcp.context7.com/mcp"
+    ],
+    "deepseek": [
+     "In Cline: MCP Servers → Configure, add \"context7\" with URL https://mcp.context7.com/mcp.",
+     "Set Cline's API provider to DeepSeek."
+    ],
+    "open": [
+     "Add it as an MCP server in your agent's settings (Cline, OpenCode and others) with URL https://mcp.context7.com/mcp."
+    ]
+   }
+  },
+  {
+   "name": "MCP reference servers",
+   "by": "Model Context Protocol",
+   "origin": "official",
+   "kind": "List",
+   "url": "https://github.com/modelcontextprotocol/servers",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev",
+    "data"
+   ],
+   "goals": [
+    "github",
+    "wh"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "The protocol's own reference servers (filesystem, fetch, git, memory and more) plus a long list of third-party servers.",
+   "install": {
+    "claude": [
+     "Each server folder has its own install command. Add it to your agent as an MCP server.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Each server folder has its own install command. Add it to your agent as an MCP server.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Each server folder has its own install command. Add it to your agent as an MCP server.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Each server folder has its own install command. Add it to your agent as an MCP server.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Each server folder has its own install command. Add it to your agent as an MCP server.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Browser Use",
+   "by": "Browser Use",
+   "origin": "company",
+   "kind": "Framework",
+   "url": "https://github.com/browser-use/browser-use",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev",
+    "data",
+    "biz"
+   ],
+   "goals": [
+    "web",
+    "auto"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Lets an AI agent drive a real browser: fill forms, scrape pages, test web apps.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install browser-use@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on browser-use."
+    ],
+    "chatgpt": [
+     "$ pip install 'browser-use==1.0.12'",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ pip install 'browser-use==1.0.12'",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ pip install 'browser-use==1.0.12'",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ pip install 'browser-use==1.0.12'",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Engineering plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "review",
+    "method",
+    "docs"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Standups, code review, architecture decisions, incident response and technical docs.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install engineering@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on engineering."
+    ]
+   }
+  },
+  {
+   "name": "Security guidance",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-plugins-official",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "dev"
+   ],
+   "goals": [
+    "review"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Reviews code Claude writes for injection, XSS and other security problems before you commit.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install security-guidance@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on security-guidance."
+    ]
+   }
+  },
+  {
+   "name": "skills CLI and skills.sh",
+   "by": "Vercel",
+   "origin": "company",
+   "kind": "Directory",
+   "url": "https://github.com/vercel-labs/skills",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "One command searches and installs skills for Claude Code, Codex, Gemini CLI, Cline, OpenCode and dozens of other agents.",
+   "install": {
+    "claude": [
+     "$ npx skills find \"your topic\"",
+     "Then install with -a claude-code."
+    ],
+    "chatgpt": [
+     "$ npx skills find \"your topic\"",
+     "Then install with -a codex."
+    ],
+    "gemini": [
+     "$ npx skills find \"your topic\"",
+     "Then install with -a gemini-cli."
+    ],
+    "deepseek": [
+     "$ npx skills find \"your topic\"",
+     "Then install with -a cline and use DeepSeek as Cline's provider."
+    ],
+    "open": [
+     "$ npx skills find \"your topic\"",
+     "Then install with -a and your agent's name."
+    ]
+   }
+  },
+  {
+   "name": "Claude connectors directory",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Directory",
+   "url": "https://claude.com/plugins",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "Connect Claude to apps you already use (and browse plugins) without a terminal.",
+   "install": {
+    "claude": [
+     "In the Claude app: Customize → Connectors → Browse connectors, then search for your app.",
+     "Plugins and skills are listed at claude.com/plugins."
+    ]
+   }
+  },
+  {
+   "name": "ChatGPT Plugins directory",
+   "by": "OpenAI",
+   "origin": "official",
+   "kind": "Directory",
+   "url": "https://github.com/openai/plugins",
+   "last_commit": "2026-12-10",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "Since July 2026, ChatGPT's app directory is a Plugins directory that bundles apps and skills for ChatGPT and Codex.",
+   "install": {
+    "chatgpt": [
+     "In ChatGPT, open Plugins and search for your task or app.",
+     "Codex app: Plugins in the sidebar. Codex CLI: type /plugins."
+    ]
+   }
+  },
+  {
+   "name": "Gemini CLI extensions gallery",
+   "by": "Google",
+   "origin": "official",
+   "kind": "Directory",
+   "url": "https://geminicli.com/extensions",
+   "last_commit": "2026-12-10",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "Browse extensions for Gemini CLI. Any extension on GitHub installs with one command.",
+   "install": {
+    "gemini": [
+     "Pick an extension at geminicli.com/extensions, then:",
+     "$ gemini extensions install <github-url>"
+    ]
+   }
+  },
+  {
+   "name": "Gemini Gems",
+   "by": "Google",
+   "origin": "official",
+   "kind": "App feature",
+   "url": "https://gemini.google.com",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "voice",
+    "copy",
+    "study"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "A Gem is a saved Gemini with your own instructions and files. Give it your style rules and a few past posts and it writes closer to your voice.",
+   "install": {
+    "gemini": [
+     "In the Gemini app, create a Gem. Paste your style rules, upload examples of your own work, and save it."
+    ]
+   }
+  },
+  {
+   "name": "Claude Projects",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "App feature",
+   "url": "https://claude.ai",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "all"
+   ],
+   "goals": [
+    "voice",
+    "copy",
+    "corpus",
+    "study"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "A project keeps your instructions and reference files, so every chat in it starts with your style guide and examples.",
+   "install": {
+    "claude": [
+     "In Claude, create a project. Add instructions about your style and upload samples of your own work."
+    ]
+   }
+  },
+  {
+   "name": "Document skills (Excel, Word, PowerPoint, PDF)",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Skills",
+   "url": "https://github.com/anthropics/skills",
+   "last_commit": "2026-12-04",
+   "fields": [
+    "fin",
+    "biz",
+    "data",
+    "law"
+   ],
+   "goals": [
+    "files",
+    "viz"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "Anthropic's skills for creating and editing .xlsx, .docx, .pptx and .pdf files with formulas, formatting and charts intact.",
+   "install": {
+    "claude": [
+     "Built into the Claude app. For Claude Code:",
+     "$ /plugin marketplace add anthropics/skills",
+     "$ /plugin install document-skills@anthropic-agent-skills"
+    ],
+    "chatgpt": [
+     "Needs Node.js. Installs into Codex:",
+     "$ npx skills add anthropics/skills -a codex"
+    ],
+    "gemini": [
+     "Needs Node.js. Installs into Gemini CLI:",
+     "$ npx skills add anthropics/skills -a gemini-cli"
+    ],
+    "deepseek": [
+     "Install into Cline, then set Cline's API provider to DeepSeek:",
+     "$ npx skills add anthropics/skills -a cline"
+    ],
+    "open": [
+     "Pick your agent with -a (opencode, cline, cursor, github-copilot and others):",
+     "$ npx skills add anthropics/skills -a opencode"
+    ]
+   }
+  },
+  {
+   "name": "Financial analysis",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/financial-services",
+   "last_commit": "2026-11-30",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "model",
+    "research",
+    "files"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "DCF, comps, LBO and three-statement models, competitive analysis and deck checks.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/financial-services",
+     "$ /plugin install financial-analysis@claude-for-financial-services",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/financial-services, then turn on financial-analysis."
+    ]
+   }
+  },
+  {
+   "name": "Equity research",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/financial-services",
+   "last_commit": "2026-11-30",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "research"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Earnings analysis, initiating-coverage reports and research workflows.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/financial-services",
+     "$ /plugin install equity-research@claude-for-financial-services",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/financial-services, then turn on equity-research."
+    ]
+   }
+  },
+  {
+   "name": "Investment banking",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/financial-services",
+   "last_commit": "2026-11-30",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "model",
+    "research",
+    "files"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Client and market insights, deck creation, financial analysis and transaction tracking.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/financial-services",
+     "$ /plugin install investment-banking@claude-for-financial-services",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/financial-services, then turn on investment-banking."
+    ]
+   }
+  },
+  {
+   "name": "Fund admin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/financial-services",
+   "last_commit": "2026-11-30",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "close"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "GL reconciliation, break tracing, accruals, roll-forwards, variance commentary and NAV tie-out.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/financial-services",
+     "$ /plugin install fund-admin@claude-for-financial-services",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/financial-services, then turn on fund-admin."
+    ]
+   }
+  },
+  {
+   "name": "Operations (KYC)",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/financial-services",
+   "last_commit": "2026-11-30",
+   "fields": [
+    "fin",
+    "law"
+   ],
+   "goals": [
+    "kyc"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Parses KYC documents and checks them against a rules grid, flagging what's missing.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/financial-services",
+     "$ /plugin install operations@claude-for-financial-services",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/financial-services, then turn on operations."
+    ]
+   }
+  },
+  {
+   "name": "Finance plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "close",
+    "files"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Journal entries, reconciliation, financial statements, variance analysis and audit prep.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install finance@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on finance."
+    ]
+   }
+  },
+  {
+   "name": "LSEG",
+   "by": "LSEG",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/LSEG-API-Samples/lseg-claude-plugin",
+   "last_commit": "2026-02-23",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "market",
+    "model"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "LSEG data access",
+   "summary": "Price bonds, analyze yield curves, value options and build macro dashboards with LSEG data. Needs LSEG data access.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install lseg@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on lseg."
+    ]
+   }
+  },
+  {
+   "name": "S&P Global",
+   "by": "S&P Global / Kensho",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/kensho-technologies/spglobal-agent-skills",
+   "last_commit": "2026-07-28",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "research",
+    "market"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "S&P Global data access",
+   "summary": "Company tearsheets, earnings previews and transaction summaries from S&P Global data. Needs S&P Global access.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install sp-global@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on sp-global."
+    ]
+   }
+  },
+  {
+   "name": "Daloopa",
+   "by": "Daloopa",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/daloopa/plugin",
+   "last_commit": "2026-07-22",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "model",
+    "research"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "a Daloopa account",
+   "summary": "Financial analysis skills on top of Daloopa's fundamentals data. Needs a Daloopa account.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install daloopa@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on daloopa."
+    ]
+   }
+  },
+  {
+   "name": "OpenBB",
+   "by": "OpenBB",
+   "origin": "company",
+   "kind": "Platform",
+   "url": "https://github.com/OpenBB-finance/OpenBB",
+   "last_commit": "2026-11-29",
+   "fields": [
+    "fin",
+    "data"
+   ],
+   "goals": [
+    "market",
+    "research",
+    "nb"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Open-source financial data platform for Python. Connect once and use the data in notebooks, Excel, a REST API or as MCP tools for agents.",
+   "install": {
+    "claude": [
+     "$ pip install openbb",
+     "The README explains the MCP server for agents.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ pip install openbb",
+     "The README explains the MCP server for agents.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ pip install openbb",
+     "The README explains the MCP server for agents.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ pip install openbb",
+     "The README explains the MCP server for agents.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ pip install openbb",
+     "The README explains the MCP server for agents.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Alpha Vantage MCP",
+   "by": "Alpha Vantage",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/alphavantage/alpha_vantage_mcp",
+   "last_commit": "2026-10-03",
+   "fields": [
+    "fin",
+    "data"
+   ],
+   "goals": [
+    "market"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "Stock, FX, crypto, fundamentals and economic indicators as tools for your agent. Free API key from alphavantage.co.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ claude mcp add --transport http alphavantage https://mcp.alphavantage.co/mcp?apikey=YOUR_API_KEY"
+    ],
+    "chatgpt": [
+     "Codex CLI:",
+     "$ codex mcp add alphavantage --url https://mcp.alphavantage.co/mcp?apikey=YOUR_API_KEY"
+    ],
+    "gemini": [
+     "Gemini CLI:",
+     "$ gemini mcp add --transport http alphavantage https://mcp.alphavantage.co/mcp?apikey=YOUR_API_KEY"
+    ],
+    "deepseek": [
+     "In Cline: MCP Servers → Configure, add \"alphavantage\" with URL https://mcp.alphavantage.co/mcp?apikey=YOUR_API_KEY.",
+     "Set Cline's API provider to DeepSeek."
+    ],
+    "open": [
+     "Add it as an MCP server in your agent's settings (Cline, OpenCode and others) with URL https://mcp.alphavantage.co/mcp?apikey=YOUR_API_KEY."
+    ]
+   }
+  },
+  {
+   "name": "FinRobot",
+   "by": "AI4Finance Foundation",
+   "origin": "community",
+   "kind": "Framework",
+   "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "research",
+    "model"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Open-source multi-agent framework for financial analysis and equity research reports.",
+   "install": {
+    "open": [
+     "$ pip install finrobot",
+     "Bring your own model key, as the README describes."
+    ]
+   }
+  },
+  {
+   "name": "FinGPT",
+   "by": "AI4Finance Foundation",
+   "origin": "community",
+   "kind": "Framework",
+   "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+   "last_commit": "2026-12-10",
+   "fields": [
+    "fin",
+    "data"
+   ],
+   "goals": [
+    "research",
+    "sci"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Open-source financial language models and datasets for researchers who want to train or test their own.",
+   "install": {
+    "open": [
+     "Clone the repo and follow the README. Best for people comfortable with Python and GPUs."
+    ]
+   }
+  },
+  {
+   "name": "TradingAgents",
+   "by": "Tauric Research",
+   "origin": "community",
+   "kind": "Framework",
+   "url": "https://github.com/TauricResearch/TradingAgents",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "trade",
+    "research"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Multi-agent trading research: analyst, researcher and risk agents debate a decision. For research and learning, not financial advice.",
+   "install": {
+    "claude": [
+     "$ curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+     "Its README lists OpenAI, Anthropic, Google, DeepSeek and OpenRouter keys.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+     "Its README lists OpenAI, Anthropic, Google, DeepSeek and OpenRouter keys.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+     "Its README lists OpenAI, Anthropic, Google, DeepSeek and OpenRouter keys.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+     "Its README lists OpenAI, Anthropic, Google, DeepSeek and OpenRouter keys.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ curl -fsSL https://tauric.ai/tradingagents/install.sh | sh",
+     "Its README lists OpenAI, Anthropic, Google, DeepSeek and OpenRouter keys.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "AI Hedge Fund",
+   "by": "virattt",
+   "origin": "community",
+   "kind": "Framework",
+   "url": "https://github.com/virattt/ai-hedge-fund",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "trade"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Educational project where investor-style agents analyze stocks. It does not place trades.",
+   "install": {
+    "claude": [
+     "$ pipx install aihf",
+     "Its README lists Anthropic, OpenAI, DeepSeek and Google among supported providers.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ pipx install aihf",
+     "Its README lists Anthropic, OpenAI, DeepSeek and Google among supported providers.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ pipx install aihf",
+     "Its README lists Anthropic, OpenAI, DeepSeek and Google among supported providers.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ pipx install aihf",
+     "Its README lists Anthropic, OpenAI, DeepSeek and Google among supported providers.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ pipx install aihf",
+     "Its README lists Anthropic, OpenAI, DeepSeek and Google among supported providers.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Financial Datasets MCP",
+   "by": "financial-datasets",
+   "origin": "community",
+   "kind": "MCP server",
+   "url": "https://github.com/financial-datasets/mcp-server",
+   "last_commit": "2025-06-05",
+   "fields": [
+    "fin"
+   ],
+   "goals": [
+    "market"
+   ],
+   "setup_level": 2,
+   "cost": 1,
+   "requires": null,
+   "summary": "Income statements, balance sheets, prices and news as MCP tools. Still listed in many directories, but check whether it's maintained.",
+   "install": {
+    "claude": [
+     "Follow the README to run the server, then add it to your agent as an MCP server.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Follow the README to run the server, then add it to your agent as an MCP server.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Follow the README to run the server, then add it to your agent as an MCP server.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Follow the README to run the server, then add it to your agent as an MCP server.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Follow the README to run the server, then add it to your agent as an MCP server.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Marketing plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "copy",
+    "seo",
+    "voice"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Content, campaign plans, competitor tracking and performance reports with a consistent brand voice.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install marketing@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on marketing."
+    ]
+   }
+  },
+  {
+   "name": "Sales plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "sales"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Call prep, follow-ups, account research, pipeline review and forecasts using your CRM, email and calendar.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install sales@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on sales."
+    ]
+   }
+  },
+  {
+   "name": "Brand Voice",
+   "by": "Tribe AI",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "voice",
+    "copy"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Learns your voice from your own documents and conversations, writes guidelines, then checks new AI content against them. Commands: /brand-voice:discover-brand and /brand-voice:generate-guidelines.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install brand-voice@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on brand-voice."
+    ]
+   }
+  },
+  {
+   "name": "Marketing Skills",
+   "by": "Corey Haines",
+   "origin": "community",
+   "kind": "Skills",
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "copy",
+    "seo",
+    "social"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "About 40 marketing skills: copywriting, conversion optimization, ads, SEO, email and more. Install all or pick a few.",
+   "install": {
+    "claude": [
+     "Needs Node.js. In a terminal:",
+     "$ npx skills add coreyhaines31/marketingskills -a claude-code",
+     "No terminal: download the skill folder as a .zip and upload it in the Claude app under Customize → Skills."
+    ],
+    "chatgpt": [
+     "Needs Node.js. Installs into Codex:",
+     "$ npx skills add coreyhaines31/marketingskills -a codex"
+    ],
+    "gemini": [
+     "Needs Node.js. Installs into Gemini CLI:",
+     "$ npx skills add coreyhaines31/marketingskills -a gemini-cli"
+    ],
+    "deepseek": [
+     "Install into Cline, then set Cline's API provider to DeepSeek:",
+     "$ npx skills add coreyhaines31/marketingskills -a cline"
+    ],
+    "open": [
+     "Pick your agent with -a (opencode, cline, cursor, github-copilot and others):",
+     "$ npx skills add coreyhaines31/marketingskills -a opencode"
+    ]
+   }
+  },
+  {
+   "name": "Adobe for creativity",
+   "by": "Adobe",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/adobe/skills",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "visual"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "an Adobe account",
+   "summary": "Creative Cloud tools for images, vectors, design and video: batch edits and resizing for different platforms. Uses your Adobe account.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install adobe-for-creativity@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on adobe-for-creativity."
+    ]
+   }
+  },
+  {
+   "name": "Canva",
+   "by": "Canva",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/canva-sdks/canva-skills",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "visual",
+    "social"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "a Canva account",
+   "summary": "Create, edit, resize and brand-check Canva designs through the Canva MCP server.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install canva@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on canva."
+    ]
+   }
+  },
+  {
+   "name": "Postiz",
+   "by": "Postiz",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/gitroomhq/postiz-agent",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "social"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "a Postiz account or a self-hosted Postiz",
+   "summary": "Schedule posts, upload media and track analytics on 28+ platforms including X, LinkedIn, Reddit and YouTube.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install postiz@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on postiz."
+    ]
+   }
+  },
+  {
+   "name": "SearchFit SEO",
+   "by": "SearchFit",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/searchfit/searchfit-seo",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "seo"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Free SEO toolkit: site audits, content plans, schema markup, keyword clusters and AI-visibility tracking.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install searchfit-seo@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on searchfit-seo."
+    ]
+   }
+  },
+  {
+   "name": "Apollo",
+   "by": "Apollo.io",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "sales"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "an Apollo account",
+   "summary": "Prospect, enrich leads and load outreach sequences from Apollo. Needs an Apollo account.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install apollo@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on apollo."
+    ]
+   }
+  },
+  {
+   "name": "HubSpot Sales",
+   "by": "HubSpot",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/HubSpot/hubspot-mcp-plugins",
+   "last_commit": "2026-10-12",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "sales"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "a HubSpot account",
+   "summary": "Import contacts and deals, get a prioritized morning brief and run your HubSpot sales day from Claude.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install hubspot-sales@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on hubspot-sales."
+    ]
+   }
+  },
+  {
+   "name": "Zapier",
+   "by": "Zapier",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/zapier/zapier-mcp",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz",
+    "all"
+   ],
+   "goals": [
+    "auto"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "a Zapier account",
+   "summary": "Connects 8,000+ apps so the agent can run Zapier actions for you.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install zapier@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on zapier."
+    ]
+   }
+  },
+  {
+   "name": "Small business plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "biz"
+   ],
+   "goals": [
+    "auto",
+    "sales",
+    "files"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Ready-made workflows for running a small business. You approve every step that touches money.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install small-business@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on small-business."
+    ]
+   }
+  },
+  {
+   "name": "n8n",
+   "by": "n8n",
+   "origin": "company",
+   "kind": "Platform",
+   "url": "https://github.com/n8n-io/n8n",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "biz",
+    "data",
+    "dev"
+   ],
+   "goals": [
+    "auto"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Visual workflow automation you can self-host, with AI agent steps that call the model provider you choose.",
+   "install": {
+    "claude": [
+     "Self-host with Docker:",
+     "$ docker volume create n8n_data",
+     "$ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Self-host with Docker:",
+     "$ docker volume create n8n_data",
+     "$ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Self-host with Docker:",
+     "$ docker volume create n8n_data",
+     "$ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Self-host with Docker:",
+     "$ docker volume create n8n_data",
+     "$ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Self-host with Docker:",
+     "$ docker volume create n8n_data",
+     "$ docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Dify",
+   "by": "LangGenius",
+   "origin": "company",
+   "kind": "Platform",
+   "url": "https://github.com/langgenius/dify",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "biz",
+    "data",
+    "dev"
+   ],
+   "goals": [
+    "auto",
+    "corpus"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Open-source platform to build AI apps and agents with a visual editor, document search (RAG) and many model providers.",
+   "install": {
+    "claude": [
+     "Clone the repo, go into its docker folder, then:",
+     "$ docker compose up -d",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Clone the repo, go into its docker folder, then:",
+     "$ docker compose up -d",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Clone the repo, go into its docker folder, then:",
+     "$ docker compose up -d",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Clone the repo, go into its docker folder, then:",
+     "$ docker compose up -d",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Clone the repo, go into its docker folder, then:",
+     "$ docker compose up -d",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Data plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "data",
+    "biz",
+    "fin"
+   ],
+   "goals": [
+    "sql",
+    "viz"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Write SQL, explore datasets, build charts and dashboards, and turn results into a story for stakeholders.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install data@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on data."
+    ]
+   }
+  },
+  {
+   "name": "Jupyter MCP Server",
+   "by": "Datalayer",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/datalayer/jupyter-mcp-server",
+   "last_commit": "2026-12-13",
+   "fields": [
+    "data"
+   ],
+   "goals": [
+    "nb",
+    "sci"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Lets an agent open, edit and run cells in a live Jupyter notebook.",
+   "install": {
+    "claude": [
+     "$ pip install \"jupyter-mcp-server>=1.5.0\" \"code-sandboxes>=1.1.1\"",
+     "Then connect it to your agent as the README shows (uvx is the quick start).",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ pip install \"jupyter-mcp-server>=1.5.0\" \"code-sandboxes>=1.1.1\"",
+     "Then connect it to your agent as the README shows (uvx is the quick start).",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ pip install \"jupyter-mcp-server>=1.5.0\" \"code-sandboxes>=1.1.1\"",
+     "Then connect it to your agent as the README shows (uvx is the quick start).",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ pip install \"jupyter-mcp-server>=1.5.0\" \"code-sandboxes>=1.1.1\"",
+     "Then connect it to your agent as the README shows (uvx is the quick start).",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ pip install \"jupyter-mcp-server>=1.5.0\" \"code-sandboxes>=1.1.1\"",
+     "Then connect it to your agent as the README shows (uvx is the quick start).",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "dbt MCP",
+   "by": "dbt Labs",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/dbt-labs/dbt-mcp",
+   "last_commit": "2026-12-09",
+   "fields": [
+    "data"
+   ],
+   "goals": [
+    "pipe",
+    "sql"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Gives agents your dbt project: models, lineage, the Semantic Layer and dbt commands.",
+   "install": {
+    "claude": [
+     "Claude Desktop: download dbt-mcp.mcpb from the latest release and open it.",
+     "Other clients: see docs.getdbt.com (About dbt MCP)."
+    ],
+    "chatgpt": [
+     "Follow docs.getdbt.com (About dbt MCP) for your client.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Follow docs.getdbt.com (About dbt MCP) for your client.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Follow docs.getdbt.com (About dbt MCP) for your client.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Follow docs.getdbt.com (About dbt MCP) for your client.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Snowflake MCP",
+   "by": "Snowflake Labs",
+   "origin": "company",
+   "kind": "MCP server",
+   "url": "https://github.com/Snowflake-Labs/mcp",
+   "last_commit": "2026-05-15",
+   "fields": [
+    "data"
+   ],
+   "goals": [
+    "wh",
+    "sql"
+   ],
+   "setup_level": 2,
+   "cost": 2,
+   "requires": "a Snowflake account",
+   "summary": "Query Snowflake, use Cortex search and analyst tools, and manage objects from your agent.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ claude mcp add snowflake -- uvx snowflake-labs-mcp --service-config-file config.yaml"
+    ],
+    "chatgpt": [
+     "Codex CLI:",
+     "$ codex mcp add snowflake -- uvx snowflake-labs-mcp --service-config-file config.yaml"
+    ],
+    "gemini": [
+     "Gemini CLI:",
+     "$ gemini mcp add snowflake uvx snowflake-labs-mcp --service-config-file config.yaml"
+    ],
+    "deepseek": [
+     "In Cline: MCP Servers → Configure, add \"snowflake\" with command uvx snowflake-labs-mcp --service-config-file config.yaml.",
+     "Set Cline's API provider to DeepSeek."
+    ],
+    "open": [
+     "Add it as an MCP server in your agent's settings (Cline, OpenCode and others) with command uvx snowflake-labs-mcp --service-config-file config.yaml."
+    ]
+   }
+  },
+  {
+   "name": "MCP Toolbox for Databases",
+   "by": "Google",
+   "origin": "official",
+   "kind": "MCP server",
+   "url": "https://github.com/googleapis/genai-toolbox",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "data",
+    "dev"
+   ],
+   "goals": [
+    "wh",
+    "sql"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Connects agents to Postgres, MySQL, BigQuery, AlloyDB and other databases through tools you define in a YAML file.",
+   "install": {
+    "claude": [
+     "$ npx @toolbox-sdk/server --config tools.yaml",
+     "Or: brew install mcp-toolbox. Then add it to your agent as an MCP server.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "$ npx @toolbox-sdk/server --config tools.yaml",
+     "Or: brew install mcp-toolbox. Then add it to your agent as an MCP server.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "$ npx @toolbox-sdk/server --config tools.yaml",
+     "Or: brew install mcp-toolbox. Then add it to your agent as an MCP server.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "$ npx @toolbox-sdk/server --config tools.yaml",
+     "Or: brew install mcp-toolbox. Then add it to your agent as an MCP server.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "$ npx @toolbox-sdk/server --config tools.yaml",
+     "Or: brew install mcp-toolbox. Then add it to your agent as an MCP server.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "Scientific agent skills",
+   "by": "K-Dense AI",
+   "origin": "community",
+   "kind": "Skills",
+   "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+   "last_commit": "2026-12-07",
+   "fields": [
+    "data"
+   ],
+   "goals": [
+    "sci",
+    "nb"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "A large set of skills for scientific Python packages, databases and analysis workflows.",
+   "install": {
+    "claude": [
+     "Needs Node.js. In a terminal:",
+     "$ npx skills add K-Dense-AI/scientific-agent-skills -a claude-code",
+     "No terminal: download the skill folder as a .zip and upload it in the Claude app under Customize → Skills."
+    ],
+    "chatgpt": [
+     "Needs Node.js. Installs into Codex:",
+     "$ npx skills add K-Dense-AI/scientific-agent-skills -a codex"
+    ],
+    "gemini": [
+     "Needs Node.js. Installs into Gemini CLI:",
+     "$ npx skills add K-Dense-AI/scientific-agent-skills -a gemini-cli"
+    ],
+    "deepseek": [
+     "Install into Cline, then set Cline's API provider to DeepSeek:",
+     "$ npx skills add K-Dense-AI/scientific-agent-skills -a cline"
+    ],
+    "open": [
+     "Pick your agent with -a (opencode, cline, cursor, github-copilot and others):",
+     "$ npx skills add K-Dense-AI/scientific-agent-skills -a opencode"
+    ]
+   }
+  },
+  {
+   "name": "Commercial legal",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-for-legal",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "contract"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Reviews vendor agreements, NDAs and SaaS contracts against your playbook and tracks renewal and cancel-by dates.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/claude-for-legal",
+     "$ /plugin install commercial-legal@claude-for-legal",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/claude-for-legal, then turn on commercial-legal."
+    ]
+   }
+  },
+  {
+   "name": "Privacy legal",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-for-legal",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "privacy"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "PIAs, DPA reviews, DSAR responses on statutory timelines, and policy drift checks.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/claude-for-legal",
+     "$ /plugin install privacy-legal@claude-for-legal",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/claude-for-legal, then turn on privacy-legal."
+    ]
+   }
+  },
+  {
+   "name": "AI governance legal",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-for-legal",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "privacy"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Triages AI use cases against your registry, runs impact assessments and reviews vendor AI terms.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/claude-for-legal",
+     "$ /plugin install ai-governance-legal@claude-for-legal",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/claude-for-legal, then turn on ai-governance-legal."
+    ]
+   }
+  },
+  {
+   "name": "Litigation legal",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-for-legal",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "lit"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Tracks matters, deadlines and holds, and drafts chronologies, claim charts and deposition prep.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/claude-for-legal",
+     "$ /plugin install litigation-legal@claude-for-legal",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/claude-for-legal, then turn on litigation-legal."
+    ]
+   }
+  },
+  {
+   "name": "Law student",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/claude-for-legal",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "study"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Socratic drills, case briefs, outlines, IRAC grading and bar prep, without writing your work for you.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/claude-for-legal",
+     "$ /plugin install law-student@claude-for-legal",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/claude-for-legal, then turn on law-student."
+    ]
+   }
+  },
+  {
+   "name": "Legal plugin",
+   "by": "Anthropic",
+   "origin": "official",
+   "kind": "Plugin",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "last_commit": "2026-12-08",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "contract",
+    "case",
+    "corpus"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": "Claude Code or the Claude desktop app (Cowork), which come with paid Claude plans",
+   "summary": "Contract review, NDA triage, compliance workflows, briefs and precedent research for in-house teams.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install legal@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on legal."
+    ]
+   }
+  },
+  {
+   "name": "Contract review skill",
+   "by": "evolsb",
+   "origin": "community",
+   "kind": "Skills",
+   "url": "https://github.com/evolsb/claude-legal-skill",
+   "last_commit": "2026-07-23",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "contract"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "A community skill that reviews contracts clause by clause. Works in Claude Code and Codex.",
+   "install": {
+    "claude": [
+     "$ git clone https://github.com/evolsb/claude-legal-skill ~/.claude/skills/contract-review"
+    ],
+    "chatgpt": [
+     "$ git clone https://github.com/evolsb/claude-legal-skill ~/.codex/skills/contract-review"
+    ]
+   }
+  },
+  {
+   "name": "CourtListener MCP",
+   "by": "cyanheads",
+   "origin": "community",
+   "kind": "MCP server",
+   "url": "https://github.com/cyanheads/courtlistener-mcp-server",
+   "last_commit": "2026-11-20",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "case"
+   ],
+   "setup_level": 1,
+   "cost": 0,
+   "requires": null,
+   "summary": "Full-text search across millions of US court opinions, dockets and judges from the Free Law Project's CourtListener. Free API token.",
+   "install": {
+    "claude": [
+     "No terminal: in the Claude app, Customize → Connectors → Browse connectors and search \"CourtListener\".",
+     "Claude Code:",
+     "$ claude mcp add courtlistener -- npx -y @cyanheads/courtlistener-mcp-server",
+     "Set COURTLISTENER_API_TOKEN as an environment variable. Don't paste the key into a chat."
+    ],
+    "chatgpt": [
+     "Codex CLI:",
+     "$ codex mcp add courtlistener -- npx -y @cyanheads/courtlistener-mcp-server",
+     "Set COURTLISTENER_API_TOKEN as an environment variable on your computer. Don't paste the key into a chat."
+    ],
+    "gemini": [
+     "Gemini CLI:",
+     "$ gemini mcp add courtlistener npx -y @cyanheads/courtlistener-mcp-server",
+     "Set COURTLISTENER_API_TOKEN as an environment variable on your computer. Don't paste the key into a chat."
+    ],
+    "deepseek": [
+     "In Cline: MCP Servers → Configure, add \"courtlistener\" with command npx -y @cyanheads/courtlistener-mcp-server.",
+     "Set Cline's API provider to DeepSeek.",
+     "Set COURTLISTENER_API_TOKEN as an environment variable on your computer. Don't paste the key into a chat."
+    ],
+    "open": [
+     "Add it as an MCP server in your agent's settings (Cline, OpenCode and others) with command npx -y @cyanheads/courtlistener-mcp-server.",
+     "Set COURTLISTENER_API_TOKEN as an environment variable on your computer. Don't paste the key into a chat."
+    ]
+   }
+  },
+  {
+   "name": "OpenContracts",
+   "by": "Open Source Legal",
+   "origin": "community",
+   "kind": "Platform",
+   "url": "https://github.com/Open-Source-Legal/OpenContracts",
+   "last_commit": "2026-12-11",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "corpus",
+    "contract"
+   ],
+   "setup_level": 2,
+   "cost": 0,
+   "requires": null,
+   "summary": "Self-hosted document analysis: annotate a set of contracts, extract data, and let any MCP client search them.",
+   "install": {
+    "claude": [
+     "Self-host it with Docker as the README shows, then connect its built-in MCP server to your agent.",
+     "Choose Anthropic (API key, not your Claude.ai plan) as the model provider in its settings."
+    ],
+    "chatgpt": [
+     "Self-host it with Docker as the README shows, then connect its built-in MCP server to your agent.",
+     "Choose OpenAI (API key) as the model provider in its settings."
+    ],
+    "gemini": [
+     "Self-host it with Docker as the README shows, then connect its built-in MCP server to your agent.",
+     "Choose Google Gemini (API key) as the model provider in its settings."
+    ],
+    "deepseek": [
+     "Self-host it with Docker as the README shows, then connect its built-in MCP server to your agent.",
+     "Choose DeepSeek (API key from platform.deepseek.com) as the model provider in its settings."
+    ],
+    "open": [
+     "Self-host it with Docker as the README shows, then connect its built-in MCP server to your agent.",
+     "Choose whichever model provider you use as the model provider in its settings."
+    ]
+   }
+  },
+  {
+   "name": "GC AI",
+   "by": "GC AI",
+   "origin": "company",
+   "kind": "Plugin",
+   "url": "https://github.com/GC-AI-Inc/gc-ai-claude-plugin",
+   "last_commit": "2026-07-31",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "corpus",
+    "contract"
+   ],
+   "setup_level": 1,
+   "cost": 2,
+   "requires": "a GC AI account",
+   "summary": "Work in your GC AI legal knowledge base from Claude: upload documents, run review playbooks, ask questions grounded in your files.",
+   "install": {
+    "claude": [
+     "Claude Code:",
+     "$ /plugin marketplace add anthropics/knowledge-work-plugins",
+     "$ /plugin install gc-ai@knowledge-work-plugins",
+     "Claude desktop app (Cowork): Settings → Plugins → Add plugin, paste https://github.com/anthropics/knowledge-work-plugins, then turn on gc-ai."
+    ]
+   }
+  },
+  {
+   "name": "Awesome legal skills",
+   "by": "lawve-ai",
+   "origin": "community",
+   "kind": "List",
+   "url": "https://github.com/lawve-ai/awesome-legal-skills",
+   "last_commit": "2026-12-12",
+   "fields": [
+    "law"
+   ],
+   "goals": [
+    "*"
+   ],
+   "setup_level": 0,
+   "cost": 0,
+   "requires": null,
+   "summary": "A community list of legal skills for AI agents. Check each entry's source before installing.",
+   "install": {
+    "claude": [
+     "Browse the list, open a skill's own repo and follow its steps."
+    ],
+    "chatgpt": [
+     "Browse the list. Skills in SKILL.md format usually install with npx skills add <repo> -a codex."
+    ],
+    "gemini": [
+     "Browse the list. Skills in SKILL.md format usually install with npx skills add <repo> -a gemini-cli."
+    ],
+    "open": [
+     "Browse the list and follow each skill's own steps."
+    ],
+    "deepseek": [
+     "Browse the list. Use the skills through Cline with DeepSeek as the provider."
+    ]
+   }
+  }
+ ]
+}
